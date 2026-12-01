@@ -228,6 +228,8 @@ env.close()
 
 
 ### Final Q-table:
+<img width="992" height="183" alt="image" src="https://github.com/user-attachments/assets/f55443fe-ffaa-4cf8-afcb-e9d164baa159" />
+
 <img width="877" height="810" alt="image" src="https://github.com/user-attachments/assets/b47cb39b-8037-4aa6-a712-b39441b34a96" />
 
 <img width="1021" height="430" alt="image" src="https://github.com/user-attachments/assets/663d6f26-6dcb-46bf-a554-aa014fa978a0" />
