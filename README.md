@@ -228,17 +228,10 @@ env.close()
 
 
 ### Final Q-table:
+<img width="877" height="810" alt="image" src="https://github.com/user-attachments/assets/b47cb39b-8037-4aa6-a712-b39441b34a96" />
 
-
-
-
-
-
-
-
-
-
-<img width="942" height="420" alt="image" src="https://github.com/user-attachments/assets/a3d5d12b-b87a-4539-8df8-58267f4849b3" />
+<img width="1021" height="430" alt="image" src="https://github.com/user-attachments/assets/663d6f26-6dcb-46bf-a554-aa014fa978a0" />
+<img width="506" height="775" alt="image" src="https://github.com/user-attachments/assets/0f0dd893-683d-490d-9f76-84bfa5330777" />
 
 
 ### Average reward over last 1000 episodes:
